@@ -11,7 +11,7 @@ import lombok.NoArgsConstructor;
 @Data
 @Alias(value = "todo")
 public class Todo {
-	private Integer TodoNo;
+	private Integer todoNo;
 	private String todoContent;
 	private String todoWriter;
 	private Integer todoDone;

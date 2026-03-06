@@ -1,0 +1,14 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  color: #333;
+}
+:root {
+  --color1: #6a11cb;
+  --color2: #2575fc;
+}
+
+body {
+  background-color: #f5f5f5;
+}
